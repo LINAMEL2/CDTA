@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.goog-te-banner-frame {
+  display: none !important;
+}
+
+body {
+  top: 0px !important;
+}
+
+.goog-te-gadget {
+  font-size: 0px;
+}
+
+.goog-te-gadget span {
+  display: none;
+}
